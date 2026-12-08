@@ -34,6 +34,7 @@ Demo de modo de juego y visualización de victorias y derrotas del juego "Verifi
 Demo de modo de juego y visualización de victorias y derrotas del juego "Operaciones aritméticas": https://asciinema.org/a/3RkEGFqWO6XaVXLw
 Demo de modo de juego y visualización de victorias y derrotas del juego "Máximo común divisor (MCD)": https://asciinema.org/a/b7gzK07bhiLQHuod
 Demo de modo de juego y visualización de victorias y derrotas del juego "Progresión aritmética": https://asciinema.org/a/WWAjuOQu7ib5ls1x
+Demo de modo de juego y visualización de victorias y derrotas del juego "¿Es primo?": https://asciinema.org/a/8GLpZiFUXjWNbNFB
 
 ---
 

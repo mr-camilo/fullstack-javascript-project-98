@@ -20,3 +20,6 @@ brain-calc: #Comando corto para ejecutar juego "Operaciones aritméticas"
 
 brain-gcd: #Comando corto para ejecutar juego "Máximo común divisor (MCD)"
 	node bin/brain-gcd.js
+
+brain-prime: #Comando corto para ejecutar juego "¿Es primo?"
+	node bin/brain-prime.js
