@@ -21,10 +21,28 @@ Así debería funcionar: https://asciinema.org/a/l40Lrk3midkLmNEOmgZErGnY7
 
 <!-- Describa la instalación: clonación, dependencias, variables de entorno -->
 
+Este proyecto consiste en el desarrollo de cinco juegos de consola utilizando Node.js. En estos juegos, el usuario debe responder correctamente las preguntas sugeridas para ganar. Los juegos incluidos son:
+
+1. Calculadora: que consiste en resolver operaciones aritméticas sencillas.
+2. Progresión: cuyo objetivo es encontrar el número faltante en una secuencia.
+3. ¿Es par?: determina si un número dado es par o no.
+4. Máximo común divisor: que consiste en obtener el máximo común divisor de dos números.
+5. ¿Es primo?: que consiste en determinar si un número dado es primo o no.
+
+Este proyecto requiere Node.js en su versión 18.18.2 (con npm incluido), Git y Make.
+
+Para la clonación:
 ```bash
 git clone https://github.com/mr-camilo/fullstack-javascript-project-98.git
 cd fullstack-javascript-project-98
 ```
+Para la instalación de dependencias:
+```bash
+make install
+```
+No se necesita configurar variables de entorno.
+
+Luego de esto, comienza el juego.
 
 ## Uso
 
