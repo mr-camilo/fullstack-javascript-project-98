@@ -23,3 +23,6 @@ brain-gcd: #Comando corto para ejecutar juego "Máximo común divisor (MCD)"
 
 brain-prime: #Comando corto para ejecutar juego "¿Es primo?"
 	node bin/brain-prime.js
+
+brain-progression: #Comando corto para ejecutar juego "Progresiones"
+	node bin/brain-progression.js
