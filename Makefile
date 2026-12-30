@@ -1,7 +1,7 @@
 install: #Ejecutar npm ci
 	npm ci
 
-.PHONY: install brain-games publish lint brain-even brain-calc brain-gcd
+.PHONY: install brain-games publish lint brain-even brain-calc brain-gcd brain-prime brain-progression brain-square
 
 brain-games: #Comando corto para ejecutar juego
 	node bin/brain-games.js
@@ -26,3 +26,6 @@ brain-prime: #Comando corto para ejecutar juego "¿Es primo?"
 
 brain-progression: #Comando corto para ejecutar juego "Progresiones"
 	node bin/brain-progression.js
+
+brain-square: #Comando corto para ejecutar juego "Cuadrado de un número"
+	node bin/brain-square.js
