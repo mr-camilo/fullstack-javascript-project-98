@@ -32,14 +32,18 @@ Este proyecto consiste en el desarrollo de cinco juegos de consola utilizando No
 Este proyecto requiere Node.js en su versión 18.18.2 (con npm incluido), Git y Make.
 
 Para la clonación:
+
 ```bash
 git clone https://github.com/mr-camilo/fullstack-javascript-project-98.git
 cd fullstack-javascript-project-98
 ```
+
 Para la instalación de dependencias:
+
 ```bash
 make install
 ```
+
 No se necesita configurar variables de entorno.
 
 Luego de esto, comienza el juego.
@@ -53,6 +57,7 @@ Demo de modo de juego y visualización de victorias y derrotas del juego "Operac
 Demo de modo de juego y visualización de victorias y derrotas del juego "Máximo común divisor (MCD)": https://asciinema.org/a/b7gzK07bhiLQHuod
 Demo de modo de juego y visualización de victorias y derrotas del juego "Progresión aritmética": https://asciinema.org/a/WWAjuOQu7ib5ls1x
 Demo de modo de juego y visualización de victorias y derrotas del juego "¿Es primo?": https://asciinema.org/a/8GLpZiFUXjWNbNFB
+Demo de modo de juego y visualización de victorias y derrotas del juego "Cuadrado de un número": https://asciinema.org/a/cFYfSExYZzPIIYSL
 
 ---
 
