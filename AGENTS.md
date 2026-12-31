@@ -20,6 +20,7 @@
 - `src/games/*.js`: un módulo por juego. Exporta `instruccion` (string) y `generarRonda()` que retorna `{ pregunta, respuestaCorrecta }`; `respuestaCorrecta` debe ser string (la comparación es igualdad estricta de strings contra la entrada del usuario).
 - `bin/brain-games.js` es solo el entrypoint de saludo (sin bucle de juego).
 - Los textos/prompts visibles al usuario están en español; preservar el español al modificar mensajes.
+- Mostrar los cambios antes de ejecutarlos y pedir aprobación.
 
 ## Restricciones del repo
 
